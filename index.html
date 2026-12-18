@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primera Página Web</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            max-width: 700px;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #4f46e5, #7c3aed);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            opacity: 0.9;
+            font-size: 1.1rem;
+        }
+
+        main {
+            padding: 35px 30px;
+        }
+
+        section {
+            margin-bottom: 28px;
+        }
+
+        h2 {
+            color: #4f46e5;
+            margin-bottom: 12px;
+            font-size: 1.4rem;
+            border-bottom: 2px solid #e0e7ff;
+            padding-bottom: 6px;
+        }
+
+        p {
+            margin-bottom: 12px;
+            color: #444;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            background: #f5f3ff;
+            margin-bottom: 8px;
+            padding: 12px 16px;
+            border-radius: 8px;
+            border-left: 4px solid #7c3aed;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #e0e7ff;
+            color: #4f46e5;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-top: 8px;
+        }
+
+        footer {
+            background: #f8fafc;
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+            font-size: 0.9rem;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        a {
+            color: #4f46e5;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>¡Hola, mundo!</h1>
+            <p>Mi primera página web con HTML</p>
+        </header>
+
+        <main>
+            <section>
+                <h2>Sobre mí</h2>
+                <p>
+                    Esta es mi primera página web creada como parte de la práctica de 
+                    <strong>Control de Versiones con Git y GitHub</strong>.
+                </p>
+                <p>
+                    Estoy aprendiendo a usar Git para gestionar el código y GitHub para 
+                    compartir mis proyectos con el mundo.
+                </p>
+            </section>
+
+            <section>
+                <h2>Lo que estoy aprendiendo</h2>
+                <ul>
+                    <li>Crear y configurar una cuenta en GitHub</li>
+                    <li>Inicializar un repositorio local con <code>git init</code></li>
+                    <li>Hacer commits y subir el proyecto con <code>git push</code></li>
+                    <li>Trabajar con HTML y control de versiones</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Estado del proyecto</h2>
+                <p>Primer commit realizado correctamente.</p>
+                <span class="badge">Práctica 2 · Git & GitHub</span>
+            </section>
+        </main>
+
+        <footer>
+            <p>Hecho con ❤️ · Control de versiones · <a href="https://github.com" target="_blank">GitHub</a></p>
+        </footer>
+    </div>
+</body>
+</html>
